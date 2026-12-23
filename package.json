@@ -1,0 +1,13 @@
+{
+  "name": "knip-playwright-reporter-path",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "knip": "knip",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "knip": "^6.57.0"
+  }
+}
